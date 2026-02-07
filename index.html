@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      padding: 40px;
+    }
+
+    /* Clock */
+    .clock {
+      position: fixed;
+      top: 20px;
+      right: 30px;
+      font-size: 18px;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 8px 15px;
+      border-radius: 8px;
+    }
+
+    /* Content */
+    .container {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .container h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .container p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .container img {
+      width: 200px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Clock -->
+  <div class="clock" id="clock">00:00:00</div>
+
+  <!-- Main Content -->
+  <div class="container">
+    <img src="https://via.placeholder.com/200" alt="My Photo">
+    <h1>Hello, I'm Mohamed 👋</h1>
+    <p>
+      I'm a beginner web developer learning HTML, CSS, and JavaScript.
+      This is my first simple website created using VS Code.
+    </p>
+  </div>
+
+  <script>
+    function updateClock() {
+      const clock = document.getElementById("clock");
+      const now = new Date();
+      const time = now.toLocaleTimeString();
+      clock.innerHTML = time;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+
+</body>
+</html>
